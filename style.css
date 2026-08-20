@@ -1,0 +1,140 @@
+/* ==========================================================================
+   1. GLOBAL & BASE STYLES
+   ========================================================================== */
+body {
+    background-color: #f4f6f9; /* ใช้สีนี้เพื่อให้คุมโทน Dashboard ได้ดี */
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. NAVBAR & NAVIGATION
+   ========================================================================== */
+.navbar {
+    position: relative;
+    z-index: 1050; /* ป้องกันการถูกบังโดย Card ใน Dashboard */
+}
+
+.navbar-brand img {
+    height: 38px !important;
+    width: auto !important;
+    object-fit: contain;
+}
+
+.dropdown-menu {
+    margin-top: 0.5rem !important;
+}
+
+/* ==========================================================================
+   3. HERO BANNER & SEARCH (Frontend)
+   ========================================================================== */
+.hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%), url('https://images.unsplash.com/photo-1509391365360-8e9538f3a2e1?auto=format&fit=crop&w=1920&q=80');
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+    position: relative;
+}
+
+.search-glass-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50rem;
+    padding: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.search-box-input {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: none;
+    box-shadow: none !important;
+    padding-left: 20px;
+}
+
+.search-box-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ==========================================================================
+   4. PRODUCT CATALOG COMPONENTS
+   ========================================================================== */
+.product-card {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 16px !important;
+    overflow: hidden;
+    background: #ffffff !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* Product Image Styling */
+.product-img-wrapper {
+    height: 230px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 1px solid #f1f5f9;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .product-img-wrapper {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.product-img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.08)); 
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.08); 
+}
+
+/* Misc Product Elements */
+.no-image-placeholder {
+    color: #94a3b8;
+    text-align: center;
+    font-size: 0.9rem;
+}
+.no-image-placeholder i {
+    font-size: 2.8rem;
+    display: block;
+    margin-bottom: 6px;
+    color: #cbd5e1;
+}
+
+.badge-status {
+    padding: 6px 14px;
+    border-radius: 50rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.product-name-link:hover {
+    color: #0d6efd !important;
+    text-decoration: underline !important;
+}
